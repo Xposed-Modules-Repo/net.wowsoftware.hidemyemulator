@@ -80,7 +80,9 @@ Please restart your emulator after every update.
 
 Proteus is an optional Zygisk module for Premium users. You do not need it. Flash it in your root manager and restart. Hide My Emulator then hands it the same phone details, so apps that dig deeper still see the same phone.
 
-It ships with the release: look for `proteus-v1.0-release.zip` in the Assets of the [latest release](https://github.com/Xposed-Modules-Repo/net.wowsoftware.hidemyemulator/releases/latest).
+If you already have it, keep it up to date. The app tells you when Proteus needs an update, and Premium stops working until you update a Proteus that is too old.
+
+It ships with the release: look for the Proteus zip in the Assets of each [release](https://github.com/Xposed-Modules-Repo/net.wowsoftware.hidemyemulator/releases/latest).
 
 ## Premium
 
