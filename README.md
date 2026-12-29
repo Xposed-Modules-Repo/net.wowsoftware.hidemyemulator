@@ -20,7 +20,7 @@ Apps can tell when they run in an emulator or see root. Hide My Emulator makes t
 
 - Android 9.0+ (API level 28 or newer)
 - A rooted Android emulator (Magisk or another root method)
-- A working LSPosed framework ([LSPosed](https://github.com/JingMatrix/LSPosed/releases) or Vector)
+- A working LSPosed framework ([Vector](https://github.com/JingMatrix/Vector/releases) or LSPosed)
 - An active Premium plan (see [Premium](#premium))
 
 Tested on LDPlayer, BlueStacks, MuMu, Nox, MEmu and the Android Studio emulator. Any other emulator where you can install Magisk and LSPosed follows the same steps.
@@ -33,7 +33,7 @@ You pick the apps. For those apps only, Hide My Emulator replaces what the emula
 
 ## Feature List
 
-### Twelve protections, one switch each
+### Thirteen protections, one switch each
 
 - **Phone name and model** — Apps see a real phone brand and model, not an emulator.
 - **Emulator settings and files** — Settings and files that only an emulator has are gone, just like on a real phone.
@@ -47,11 +47,13 @@ You pick the apps. For those apps only, Hide My Emulator replaces what the emula
 - **Processor** — Apps see a phone processor, not the PC chip the emulator runs on.
 - **Root** — Magisk and other root tools stay out of sight, so root checks pass.
 - **Xposed and LSPosed** — LSPosed and this module are hidden as well, so apps find nothing unusual.
+- **VPN and proxy** — Most apps don't see that a VPN or proxy is on. Some can still notice it, especially on LDPlayer and BlueStacks.
 
 ### Pick the phone, pick the country
 
 - **A library of real phones** — Your emulator can show itself as one of 24 real phones, from Android 9 to Android 16. The app suggests phones made for your emulator's Android version.
 - **One country, everything follows** — Pick a country. The SIM carrier, phone number, language, time zone and location all change to match it.
+- **Follow my IP** — With one tap, the time zone, language, location and SIM can match the country of your IP address.
 - **Everything matches** — Model, Android version, chip, SIM, device name and device identifiers all describe the same phone, however an app checks.
 - **Each emulator is its own phone** — Every emulator gets its own device codes and its own slightly different location, and keeps them after a restart.
 
@@ -64,11 +66,11 @@ Open **Device profile** from the phone card at the top of **Protection** on the 
 - **Emulator system apps hidden** — Apps that only an emulator ships do not show up in the app list that other apps can read.
 - **Works on PC and x86 emulators** — The signs that an app is running on a PC processor are hidden too.
 - **Ready for new Android** — Supports the newest Android devices and emulators, including 16 KB memory pages.
-- **Five languages** — English, 简体中文, Русский, Bahasa Indonesia and Hindi (Latin script).
+- **Nine languages** — English, 简体中文, Русский, Bahasa Indonesia, Hindi (Latin script), Français, Español, 한국어 and 日本語.
 
 ## Getting Started
 
-1. Root your emulator and install LSPosed. The [install guide](https://hidemyemulator.com/en/how-to-install/) has step-by-step instructions for the Android Studio emulator and LDPlayer 9.
+1. Root your emulator and install LSPosed. The [install guide](https://hidemyemulator.com/en/how-to-install/) has step-by-step instructions for the Android Studio emulator, LDPlayer and BlueStacks.
 2. Install the Hide My Emulator APK from [Releases](https://github.com/Xposed-Modules-Repo/net.wowsoftware.hidemyemulator/releases/latest). In LSPosed Manager, turn the module on and tick every app that should see a real phone.
 3. Open Hide My Emulator, sign in with your HME account and get Premium.
 4. On the **Status** tab, turn on the protections you want and tap **Apply**.
